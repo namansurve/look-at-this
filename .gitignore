@@ -1,0 +1,10 @@
+# keys and private builds, never commit these
+config.env
+.env
+*PRIVATE*.zip
+*-no-key.zip
+__pycache__/
+*.pyc
+.DS_Store
+data/
+Research/
